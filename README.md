@@ -44,6 +44,19 @@ Java · Spring · MySQL을 핵심 기술로 두고, 학습과 프로젝트에서
 
 [프로젝트 설명과 코드](https://github.com/team-sweethan/cakeshop#readme) · [DB 스키마 명세](https://github.com/team-sweethan/cakeshop/blob/dev/docs/database-schema.md)
 
+### [TANTAN](https://github.com/dustn5749/TANTAN)
+
+**여행 일정과 동행 모집, SNS 기능을 제공하는 웹 애플리케이션**
+
+- **구성:** 4인 팀 프로젝트
+- **역할:** 팀원
+- **담당 범위:** DB, 관리자 페이지 전담
+- 회원·게시글·신고·문의 현황을 관리하는 관리자 기능을 구현했습니다.
+
+**Tech** · Java 17 · Spring Boot 2.7 · Spring Security · MyBatis · Oracle DB · JSP
+
+[프로젝트 코드](https://github.com/dustn5749/TANTAN) · [관리자 기능](https://github.com/dustn5749/TANTAN/blob/main/src/main/java/com/team1/project/controller/AdminController.java)
+
 ### [Dialect Translator](https://github.com/ssume98/DIalect_Translator)
 
 **경상도 방언을 표준어로 변환하는 자연어 처리 프로젝트**
@@ -68,3 +81,4 @@ Java · Spring · MySQL을 핵심 기술로 두고, 학습과 프로젝트에서
 [![ssume98의 GitHub 활동 통계](https://github-stats-extended.vercel.app/api?username=ssume98&show_icons=true&hide_rank=true&hide_border=true&theme=transparent)](https://github.com/ssume98#contributions)
 
 [Contribution Activity](https://github.com/ssume98#contributions) · [All Repositories](https://github.com/ssume98?tab=repositories)
+
