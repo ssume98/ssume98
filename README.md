@@ -4,8 +4,8 @@
 
 **Full-Stack Developer · Java / Spring Boot + React**
 
-Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.<br />
-고객이 결제창을 닫아도 매장에서 결제 결과를 확인할 수 있게 만들었습니다.
+데이터베이스 설계부터 API와 화면 구현까지 직접 맡아 왔습니다.<br />
+요청이 겹치거나 응답이 늦어지는 상황에서도 기능이 제대로 동작하는지 확인합니다.
 
 ![Java](https://img.shields.io/badge/Java-1F2937?style=flat)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
@@ -20,9 +20,9 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.<b
 
 ## About Me
 
-- **팀장 경험** · 신한DS 금융SW 아카데미에서 두 프로젝트 모두 팀장을 맡았습니다.
-- **결제 연동** · 케이크샵에 돈워리 결제창을 연결하고 웹훅 전송과 수신을 모두 맡았습니다.
-- **협업** · 팀원들이 이슈와 PR, 설계 문서를 한곳에서 볼 수 있게 [GitHub와 Notion을 연결했습니다](https://github.com/team-sweethan/DonWorry/pull/215).
+- **개발 경험** · 인타운에서 ERP·MES 부품 조회 기능과 화면을 만들었습니다. 이후 여행 커뮤니티와 쇼핑몰, 금융 서비스를 개발했습니다.
+- **테스트** · 결제 중에 장바구니 수량을 바꾸거나 승인 알림이 뒤늦게 도착하는 상황을 MariaDB에서 재현했습니다.
+- **협업** · 신한DS 금융SW 아카데미에서 두 차례 팀장을 맡았습니다. 팀원들이 이슈와 PR을 한곳에서 볼 수 있도록 [GitHub와 Notion을 연결했습니다](https://github.com/team-sweethan/DonWorry/pull/215).
 
 ## Tech Stack
 
@@ -30,7 +30,7 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.<b
 | :--- | :--- |
 | **Backend** | **Java · Spring Boot** · Spring Security · Spring Modulith · JPA · MyBatis |
 | **Frontend** | **React · TypeScript** · Thymeleaf · JavaScript · HTML · CSS |
-| **Database** | MariaDB · Oracle · Flyway |
+| **Database** | MariaDB · Oracle · MySQL · Flyway |
 | **Infra** | AWS EC2 · S3 · Docker · Nginx · GitHub Actions |
 | **Data & AI** | Python · Pandas · YOLO |
 
@@ -45,22 +45,22 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.<b
 
 **소상공인을 위한 모의 카드 결제·정산 서비스** · 신한DS 2차 · 2026.10 ~ 11
 
-- **이상거래 조사** · 조사 API와 판정·처리 결과를 비교하는 React 화면을 개발했습니다.
-- **결제창과 웹훅** · 보류 알림의 전송 실패가 취소 알림까지 막던 문제를 고쳤습니다.
-- **목록 자동 갱신** · 15초마다 건수를 확인해 달라졌을 때만 사건 목록을 다시 불러옵니다.
+- **이상거래 조사** · 사건 조사 API를 만들고 보안 담당자의 판정과 실제 처리 결과를 React 화면에 나란히 표시했습니다.
+- **결제창과 웹훅** · 결제 담당자가 교육을 먼저 마쳐 [결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받았습니다. 알림별로 실패 횟수를 따로 세도록 고쳐 보류 알림이 계속 실패해도 취소 알림을 다시 보낼 수 있습니다.
+- **목록 자동 갱신** · 15초마다 상태별 건수를 확인해 달라진 경우에만 사건 목록을 다시 불러옵니다. 5분간 조작이 없으면 조회를 멈춥니다.
 
 **Tech** · Java · Spring Boot · JPA · MariaDB · React · TypeScript
 
-[프로젝트 상세](https://joopyter.shop/projects/donworry) · [조치 내역 #319](https://github.com/team-sweethan/DonWorry/pull/319) · [웹훅 재전송 테스트 #457](https://github.com/team-sweethan/DonWorry/pull/457) · [목록 갱신 #555](https://github.com/team-sweethan/DonWorry/pull/555)
+[프로젝트 상세](https://joopyter.shop/projects/donworry) · [조치 내역 #319](https://github.com/team-sweethan/DonWorry/pull/319) · [웹훅 재전송 테스트 #457](https://github.com/team-sweethan/DonWorry/pull/457) · [재시도 간격 #466](https://github.com/team-sweethan/DonWorry/pull/466) · [목록 갱신 #555](https://github.com/team-sweethan/DonWorry/pull/555)
 
 ### <img src="./assets/cakeshop.svg" width="34" height="24" alt="02"> [스윗한 케이크샵](https://github.com/team-sweethan/cakeshop_refactoring) · 6인 팀장
 
-**케이크 주문·픽업 쇼핑몰** · 신한DS 1차 · 2026.07 ~ 08 개발 · 10 ~ 11 결제 연동
+**케이크 주문·픽업 쇼핑몰** · 신한DS 1차 · [2026.07 ~ 08 쇼핑몰 개발](https://github.com/team-sweethan/cakeshop) · [10 ~ 11 돈워리 연동](https://github.com/team-sweethan/cakeshop_refactoring)
 
-- **DB 설계** · 전체 ERD를 팀원들과 함께 설계한 뒤 회원과 장바구니 테이블을 맡았습니다.
-- **회원과 보안** · 소셜 로그인과 마이페이지를 만들고 고객과 관리자의 권한을 나눴습니다.
+- **DB 설계** · 초기 ERD는 팀원들과 함께 설계했고 회원과 장바구니 테이블을 맡았습니다.
+- **회원과 보안** · 소셜 로그인과 마이페이지를 만들고 고객과 관리자의 권한을 나눴습니다. [계정을 정지하면 기존 로그인 세션도 만료되도록 했습니다.](https://github.com/team-sweethan/cakeshop/pull/64)
 - **장바구니** · 결제 중 다른 탭에서 수량을 바꾼 상품은 장바구니에 남깁니다.
-- **결제 연동** · 미확인 결제를 1분마다 조회하고, 주문이 만료됐다면 승인 취소를 요청합니다.
+- **결제 연동** · 결제 결과가 확인되지 않으면 1분마다 돈워리에서 상태를 조회합니다. 주문이 10분 뒤 만료됐는데도 카드 승인이 남아 있으면 취소를 요청합니다.
 
 **Tech** · Spring Boot · Spring Security · MyBatis · MariaDB · Thymeleaf · AWS S3
 
@@ -70,7 +70,8 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.<b
 
 **[joopyter.shop](https://joopyter.shop) 개인 포트폴리오 사이트** · 2026.12부터 운영 중
 
-- **GitHub 연동** · 저장소 목록을 따로 불러오고 조회 결과를 30분간 보관합니다.
+- **GitHub 연동** · 프로젝트 설명과 코드 링크를 먼저 보여 주고 GitHub에서 저장소의 마지막 업데이트 날짜를 불러옵니다.
+- **서버 운영** · 첫 배포 때 백엔드가 계속 재시작됐습니다. MySQL이 TCP 연결을 받을 때까지 기다렸다가 백엔드를 시작하도록 고쳤습니다.
 - **자동 배포** · 화면과 서버 중 바뀐 쪽만 빌드하고 Docker 이미지를 EC2에 배포합니다.
 
 **Tech** · Java 21 · Spring Boot 4 · React · TypeScript · Docker · GitHub Actions
@@ -81,7 +82,7 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.<b
 
 **여행 동행을 구하고 일정을 나누는 커뮤니티** · KOSA 최종 프로젝트 최우수팀 · 2023
 
-- **DB 설계** · 전체 ERD를 작성하고 Oracle로 서비스의 모든 테이블을 설계했습니다.
+- **DB 설계** · 전체 테이블의 관계도를 그리고 Oracle DB를 설계했습니다.
 - **관리자 기능** · 대시보드와 회원·게시글·신고 관리 화면을 만들었습니다.
 - **신고 처리** · 매일 새벽 4시에 신고가 5건 이상 쌓인 회원의 이용을 자동으로 제한합니다.
 
@@ -95,7 +96,7 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.<b
 | :--- | :--- |
 | 2026.05 ~ 2026.11 | **신한DS 금융SW 아카데미** 수료 · 두 프로젝트 모두 팀장 |
 | 2023.05 ~ 2023.12 | **한국소프트웨어산업협회(KOSA)** ERP 개발 과정 수료 · 최우수팀 |
-| 2022.09 ~ 2022.12 | **인타운 SI 개발팀 인턴** · SECO 코모스 ERP·MES 부품 조회 기능 개발 |
+| 2022.09 ~ 2022.12 | **인타운 SI 개발팀 인턴** · SECO 코모스 ERP·MES 부품 조회 기능과 화면 개발 |
 | 2017.03 ~ 2023.02 | **동서대학교** 인공지능응용학과 졸업 · 빅데이터학 복수전공 |
 
 **자격증** · 정보처리기사 · ADsP · SQLD
