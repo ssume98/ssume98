@@ -22,7 +22,7 @@
 
 - **개발 경험** · 인타운에서 ERP·MES 부품 조회 기능과 화면을 만들었습니다. 이후 여행 커뮤니티와 쇼핑몰, 금융 서비스를 개발했습니다.
 - **테스트** · 결제 중에 장바구니 수량을 바꾸거나 승인 알림이 뒤늦게 도착하는 상황을 MariaDB에서 재현했습니다.
-- **협업** · 신한DS 금융SW 아카데미에서 두 차례 팀장을 맡았습니다. 팀원들이 이슈와 PR을 한곳에서 볼 수 있도록 [GitHub와 Notion을 연결했습니다](https://github.com/team-sweethan/DonWorry/pull/215).
+- **협업** · 신한DS 금융SW 아카데미에서 두 차례 팀장을 맡았습니다. 돈워리에서는 [서버 구조를 두고 팀원들의 의견을 조율했습니다](https://joopyter.shop/projects/donworry#section-5).
 
 ## Tech Stack
 
@@ -48,8 +48,10 @@
 - **이상거래 조사** · 사건 조사 API를 만들고 보안 담당자의 판정과 실제 처리 결과를 React 화면에 나란히 표시했습니다.
 - **결제창과 웹훅** · 결제 담당자가 교육을 먼저 마쳐 [결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받았습니다. 알림별로 실패 횟수를 따로 세도록 고쳐 보류 알림이 계속 실패해도 취소 알림을 다시 보낼 수 있습니다.
 - **목록 자동 갱신** · 15초마다 상태별 건수를 확인해 달라진 경우에만 사건 목록을 다시 불러옵니다. 5분간 조작이 없으면 조회를 멈춥니다.
+- **서버 설계** · 팀원들과 [Spring Modulith](https://github.com/team-sweethan/DonWorry/blob/dev/docs/modulith/03-module-structure.md)로 업무별 모듈을 나누고 각 모듈 안에서는 첫 프로젝트에서 썼던 레이어드 구조를 유지했습니다.
+- **기록 공유** · GitHub Actions로 [이슈와 PR, 설계 문서를 Notion에 모았습니다](https://github.com/team-sweethan/DonWorry/pull/215).
 
-**Tech** · Java · Spring Boot · JPA · MariaDB · React · TypeScript
+**Tech** · Java · Spring Boot · Spring Modulith · JPA · MariaDB · React · TypeScript
 
 [프로젝트 상세](https://joopyter.shop/projects/donworry) · [조치 내역 #319](https://github.com/team-sweethan/DonWorry/pull/319) · [웹훅 재전송 테스트 #457](https://github.com/team-sweethan/DonWorry/pull/457) · [재시도 간격 #466](https://github.com/team-sweethan/DonWorry/pull/466) · [목록 갱신 #555](https://github.com/team-sweethan/DonWorry/pull/555)
 
