@@ -20,7 +20,7 @@
 
 ## About Me
 
-- **개발 경험** · 인타운에서 ERP·MES 부품 조회 기능과 화면을 만들었습니다. 이후 여행 커뮤니티와 쇼핑몰, 금융 서비스를 개발했습니다.
+- **개발 경험** · 인타운 인턴 때 Java로 웹 개발을 시작했습니다. 이후 여행 커뮤니티의 DB를 설계하고 케이크 쇼핑몰에 모의 결제 서비스를 연동했습니다.
 - **테스트** · 장바구니 수량을 바꾼 상품이 삭제 대상에서 빠지는지, 같은 취소 결과를 두 번 받아도 기록이 하나만 남는지 MariaDB에서 확인했습니다.
 - **협업** · 신한DS 금융SW 아카데미에서 두 차례 팀장을 맡았습니다. 돈워리에서는 [Spring Modulith 도입을 두고 팀원들의 의견을 조율했습니다](https://joopyter.shop/projects/donworry#section-5).
 
@@ -46,7 +46,7 @@
 **소상공인을 위한 모의 카드 결제·정산 서비스** · 신한DS 2차 · 2026.10 ~ 11
 
 - **이상거래 조사** · 조사 API와 [React 화면](https://github.com/team-sweethan/DonWorry/pull/319)을 만들어 보안 담당자의 판정과 실제 결제 처리 결과를 나란히 보여 줬습니다.
-- **결제 연동** · 결제 담당자가 교육을 먼저 마쳐 [결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받았습니다. 보류 알림이 여러 번 실패해도 새 취소 알림을 다시 보낼 수 있도록 실패 횟수를 알림별로 나눴습니다.
+- **결제 연동** · 결제 담당자가 교육을 먼저 마쳐 [결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받았습니다. 취소 알림을 한 번밖에 보내지 못하던 오류를 고치고 MariaDB에서 확인했습니다.
 - **관리자 홈** · 기존 API를 활용해 [처리할 일과 최근 7일간의 접근 거부 건수](https://github.com/team-sweethan/DonWorry/pull/774)를 한 화면에 배치했습니다.
 - **팀 협업** · 코드 리뷰 기준을 정리하고 GitHub Actions로 [이슈와 PR, 설계 문서를 Notion에 모았습니다](https://github.com/team-sweethan/DonWorry/pull/215).
 
@@ -98,7 +98,7 @@
 | 2026.05 ~ 2026.11 | **신한DS 금융SW 아카데미** 수료 · 두 프로젝트 모두 팀장 |
 | 2023.05 ~ 2023.12 | **한국소프트웨어산업협회(KOSA)** ERP 개발 과정 수료 · 최우수팀 |
 | 2022.09 ~ 2022.12 | **인타운 SI 개발팀 인턴** · SECO 코모스 ERP·MES 부품 조회 기능과 화면 개발 |
-| 2017.03 ~ 2023.02 | **동서대학교** 인공지능응용학과 졸업 · 빅데이터학 복수전공 |
+| 2017.02 ~ 2023.02 | **동서대학교** 인공지능응용학과 졸업 · 빅데이터전공(복수전공) |
 
 **자격증** · 정보처리기사 · ADsP · SQLD
 
