@@ -21,8 +21,8 @@
 ## About Me
 
 - **개발 경험** · 인타운에서 ERP·MES 부품 조회 기능과 화면을 만들었습니다. 이후 여행 커뮤니티와 쇼핑몰, 금융 서비스를 개발했습니다.
-- **테스트** · 결제 중에 장바구니 수량을 바꾸거나 승인 알림이 뒤늦게 도착하는 상황을 MariaDB에서 재현했습니다.
-- **협업** · 신한DS 금융SW 아카데미에서 두 차례 팀장을 맡았습니다. 돈워리에서는 [서버 구조를 두고 팀원들의 의견을 조율했습니다](https://joopyter.shop/projects/donworry#section-5).
+- **테스트** · 장바구니 수량을 바꾼 상품이 삭제 대상에서 빠지는지, 같은 취소 결과를 두 번 받아도 기록이 하나만 남는지 MariaDB에서 확인했습니다.
+- **협업** · 신한DS 금융SW 아카데미에서 두 차례 팀장을 맡았습니다. 돈워리에서는 [Spring Modulith 도입을 두고 팀원들의 의견을 조율했습니다](https://joopyter.shop/projects/donworry#section-5).
 
 ## Tech Stack
 
@@ -45,15 +45,14 @@
 
 **소상공인을 위한 모의 카드 결제·정산 서비스** · 신한DS 2차 · 2026.10 ~ 11
 
-- **이상거래 조사** · 사건 조사 API를 만들고 보안 담당자의 판정과 실제 처리 결과를 React 화면에 나란히 표시했습니다.
-- **결제창과 웹훅** · 결제 담당자가 교육을 먼저 마쳐 [결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받았습니다. 알림별로 실패 횟수를 따로 세도록 고쳐 보류 알림이 계속 실패해도 취소 알림을 다시 보낼 수 있습니다.
-- **목록 자동 갱신** · 15초마다 상태별 건수를 확인해 달라진 경우에만 사건 목록을 다시 불러옵니다. 5분간 조작이 없으면 조회를 멈춥니다.
-- **서버 설계** · 팀원들과 [Spring Modulith](https://github.com/team-sweethan/DonWorry/blob/dev/docs/modulith/03-module-structure.md)로 업무별 모듈을 나누고 각 모듈 안에서는 첫 프로젝트에서 썼던 레이어드 구조를 유지했습니다.
-- **기록 공유** · GitHub Actions로 [이슈와 PR, 설계 문서를 Notion에 모았습니다](https://github.com/team-sweethan/DonWorry/pull/215).
+- **이상거래 조사** · 조사 API와 [React 화면](https://github.com/team-sweethan/DonWorry/pull/319)을 만들어 보안 담당자의 판정과 실제 결제 처리 결과를 나란히 보여 줬습니다.
+- **결제 연동** · 결제 담당자가 교육을 먼저 마쳐 [결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받았습니다. 보류 알림이 여러 번 실패해도 새 취소 알림을 다시 보낼 수 있도록 실패 횟수를 알림별로 나눴습니다.
+- **관리자 홈** · 기존 API를 활용해 [처리할 일과 최근 7일간의 접근 거부 건수](https://github.com/team-sweethan/DonWorry/pull/774)를 한 화면에 배치했습니다.
+- **팀 협업** · 코드 리뷰 기준을 정리하고 GitHub Actions로 [이슈와 PR, 설계 문서를 Notion에 모았습니다](https://github.com/team-sweethan/DonWorry/pull/215).
 
-**Tech** · Java · Spring Boot · Spring Modulith · JPA · MariaDB · React · TypeScript
+**Tech** · Spring Boot · Spring Modulith · JPA · React · TypeScript
 
-[프로젝트 상세](https://joopyter.shop/projects/donworry) · [조치 내역 #319](https://github.com/team-sweethan/DonWorry/pull/319) · [웹훅 재전송 테스트 #457](https://github.com/team-sweethan/DonWorry/pull/457) · [재시도 간격 #466](https://github.com/team-sweethan/DonWorry/pull/466) · [목록 갱신 #555](https://github.com/team-sweethan/DonWorry/pull/555)
+[프로젝트 상세](https://joopyter.shop/projects/donworry) · [웹훅 재전송 테스트 #457](https://github.com/team-sweethan/DonWorry/pull/457) · [쇼핑몰 연동 가이드 #800](https://github.com/team-sweethan/DonWorry/pull/800)
 
 ### <img src="./assets/cakeshop.svg" width="34" height="24" alt="02"> [스윗한 케이크샵](https://github.com/team-sweethan/cakeshop_refactoring) · 6인 팀장
 
@@ -61,8 +60,8 @@
 
 - **DB 설계** · 초기 ERD는 팀원들과 함께 설계했고 회원과 장바구니 테이블을 맡았습니다.
 - **회원과 보안** · 소셜 로그인과 마이페이지를 만들고 고객과 관리자의 권한을 나눴습니다. [계정을 정지하면 기존 로그인 세션도 만료되도록 했습니다.](https://github.com/team-sweethan/cakeshop/pull/64)
-- **장바구니** · 결제 중 다른 탭에서 수량을 바꾼 상품은 장바구니에 남깁니다.
-- **결제 연동** · 결제 결과가 확인되지 않으면 1분마다 돈워리에서 상태를 조회합니다. 주문이 10분 뒤 만료됐는데도 카드 승인이 남아 있으면 취소를 요청합니다.
+- **장바구니** · 결제 후 정리할 때 주문 당시와 수량이 같은 상품만 지웁니다.
+- **결제 연동** · 웹훅과 별개로 1분마다 미확인 결제를 조회합니다. 주문이 만료된 뒤에도 카드 승인이 남아 있으면 취소를 요청합니다.
 
 **Tech** · Spring Boot · Spring Security · MyBatis · MariaDB · Thymeleaf · AWS S3
 
@@ -76,7 +75,7 @@
 - **서버 운영** · 첫 배포 때 백엔드가 계속 재시작됐습니다. MySQL이 TCP 연결을 받을 때까지 기다렸다가 백엔드를 시작하도록 고쳤습니다.
 - **자동 배포** · 화면과 서버 중 바뀐 쪽만 빌드하고 Docker 이미지를 EC2에 배포합니다.
 
-**Tech** · Java 21 · Spring Boot 4 · React · TypeScript · Docker · GitHub Actions
+**Tech** · Java 21 · Spring Boot 4 · React · Docker · EC2
 
 [배포 구조](https://joopyter.shop/projects/joopyter) · [저장소 조회 테스트](https://github.com/ssume98/joopyter/blob/main/backend/src/test/java/shop/joopyter/blog/github/GitHubServiceTest.java) · [배포 기록](https://github.com/ssume98/joopyter/actions/workflows/deploy.yml)
 
@@ -84,11 +83,11 @@
 
 **여행 동행을 구하고 일정을 나누는 커뮤니티** · KOSA 최종 프로젝트 최우수팀 · 2023
 
-- **DB 설계** · 전체 테이블의 관계도를 그리고 Oracle DB를 설계했습니다.
+- **DB 설계** · 전체 테이블의 관계도를 그리고 Oracle DB를 설계했습니다. Selenium으로 수집한 여행 정보도 테이블에 맞게 가공했습니다.
 - **관리자 기능** · 대시보드와 회원·게시글·신고 관리 화면을 만들었습니다.
 - **신고 처리** · 매일 새벽 4시에 신고가 5건 이상 쌓인 회원의 이용을 자동으로 제한합니다.
 
-**Tech** · Java · Spring Boot · MyBatis · Oracle · JavaScript · Chart.js
+**Tech** · Oracle · MyBatis · JavaScript · Chart.js · Selenium
 
 [관리자 화면과 ERD](https://joopyter.shop/projects/gatchigallae) · [관리자 기능 코드](https://github.com/dustn5749/TANTAN/blob/main/src/main/java/com/team1/project/controller/AdminController.java)
 
