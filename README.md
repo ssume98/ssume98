@@ -11,7 +11,7 @@
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 
-[Tech Stack](#tech-stack) · [Projects](#projects) · [Experience](#experience--education)
+[Projects](#projects) · [Tech Stack](#tech-stack) · [Experience](#experience--education)
 
 </div>
 
@@ -20,16 +20,6 @@
 백엔드에 강한 풀스택 개발자 주수민입니다. Java와 Spring Boot로 서버를 만들고 React로 화면을 개발합니다.
 
 기능을 설계할 때는 사용자가 화면을 보고 어떤 결정을 내릴지 먼저 생각합니다. 돈워리에서 보안 담당자가 승인 취소를 요청해도 실제로 취소되기까지는 시간이 걸렸습니다. 그래서 조사 화면에 담당자의 판정과 결제 처리 결과를 나란히 표시해 아직 처리 중인 결제를 구분할 수 있게 했습니다.
-
-## Tech Stack
-
-| 분야 | 사용 기술 |
-| :--- | :--- |
-| **Backend** | **Java · Spring Boot** · Spring Security · Spring Modulith · JPA · MyBatis |
-| **Frontend** | **React · TypeScript** · Thymeleaf · JavaScript · HTML · CSS |
-| **Database** | MariaDB · Oracle · Flyway |
-| **Infra** | AWS EC2 · S3 · Docker · GitHub Actions |
-| **Data & AI** | Python · Pandas · YOLO · Selenium |
 
 ## Projects
 
@@ -42,9 +32,9 @@
 
 **소상공인을 위한 모의 카드 결제·정산 서비스** · 신한DS 2차 · 2026.10 ~ 11
 
-결제 담당 팀원이 취업으로 교육을 먼저 마치면서 팀원들과 남은 일을 다시 나눴습니다. 저는 이상거래 조사 API와 React 화면에 더해 모의 결제창과 웹훅도 맡았습니다. 첫 프로젝트로 만든 케이크샵에 이 결제창을 연결했습니다.
+이상거래 조사 API와 React 화면을 개발했습니다. 결제 담당 팀원이 취업으로 교육을 먼저 마치면서 팀원들과 남은 일을 다시 나눴습니다. 저는 모의 결제창과 웹훅을 이어받아 첫 프로젝트인 케이크샵에 연결했습니다.
 
-- **웹훅 재전송** · 보류 알림이 292번 실패한 뒤에는 취소 알림이 한 번만 실패해도 전송이 멈췄습니다. 알림별로 실패 횟수를 따로 세도록 고치고 MariaDB에서 같은 상황을 재현해 확인했습니다.
+- **웹훅 재전송** · 보류 알림이 292번 실패한 뒤에는 취소 알림이 한 번만 실패해도 전송이 멈췄습니다. 알림별로 횟수를 따로 세도록 고쳤습니다. MariaDB에서 같은 상황을 재현하니 취소 알림의 첫 실패가 1회로 기록됐습니다.
 - **팀 의견 조율** · 첫 프로젝트에서 쓴 레이어드 구조를 유지하자는 의견과 Spring Modulith를 써 보자는 의견이 나왔습니다. 두 의견을 조율해 Spring Modulith로 업무별 모듈을 나누고 각 모듈 안에서는 레이어드 구조를 유지했습니다.
 
 **Tech** · Spring Boot · Spring Modulith · JPA · React · TypeScript
@@ -55,10 +45,10 @@
 
 **케이크 주문·픽업 쇼핑몰** · 신한DS 1차 · [2026.07 ~ 08 개발](https://github.com/team-sweethan/cakeshop) · 10 ~ 11 결제 연동
 
-초기 ERD는 팀원들과 함께 설계했고 저는 회원과 장바구니 테이블을 맡았습니다. 소셜 로그인과 마이페이지를 만들고, 관리자가 계정을 정지하면 해당 회원의 기존 로그인 세션도 모두 만료되도록 했습니다.
+초기 ERD는 팀원들과 함께 설계했고 저는 회원과 장바구니 테이블을 맡았습니다. 소셜 로그인과 마이페이지를 개발했습니다. 관리자가 계정을 정지하면 그 회원의 로그인 세션을 모두 만료시켰습니다.
 
 - **장바구니** · 결제 중에 다른 탭에서 수량을 바꾼 상품이 사라지지 않도록 주문 당시와 수량이 같은 항목만 지웠습니다.
-- **결제 연동** · 고객이 결제창을 닫아도 매장에서 결과를 확인할 수 있게 했습니다. 결과를 받지 못한 결제는 1분마다 다시 조회하고, 이미 만료된 주문에 카드 승인이 남아 있으면 취소를 요청합니다.
+- **결제 연동** · 고객이 결제창을 닫아도 매장에서 결과를 확인할 수 있게 했습니다. 결과를 받지 못한 결제는 1분마다 다시 조회하고 이미 만료된 주문에 카드 승인이 남아 있으면 취소를 요청합니다.
 
 **Tech** · Spring Boot · Spring Security · MyBatis · MariaDB · Thymeleaf · AWS S3
 
@@ -76,6 +66,16 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 
 [전체 ERD 보기](./assets/travel-erd.jpg)
 
+## Tech Stack
+
+| 분야 | 사용 기술 |
+| :--- | :--- |
+| **Backend** | **Java · Spring Boot** · Spring Security · Spring Modulith · JPA · MyBatis |
+| **Frontend** | **React · TypeScript** · Thymeleaf · JavaScript · HTML · CSS |
+| **Database** | MariaDB · Oracle · Flyway |
+| **Infra** | AWS EC2 · S3 · Docker · GitHub Actions |
+| **Data & AI** | Python · Pandas · YOLO · Selenium |
+
 ## Experience & Education
 
 | 기간 | 경력과 교육 |
@@ -86,7 +86,3 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 | 2017.02 ~ 2023.02 | **동서대학교** 인공지능응용학과 졸업 · 빅데이터전공(복수전공) |
 
 **자격증** · 정보처리기사 · ADsP · SQLD
-
-## GitHub Stats
-
-[![ssume98의 GitHub 활동 통계](https://github-stats-extended.vercel.app/api?username=ssume98&show_icons=true&hide_rank=true&hide_border=true&bg_color=0e1729&title_color=adc7ff&text_color=f1f5ff&icon_color=8aafff&border_radius=12)](https://github.com/ssume98#contributions)
