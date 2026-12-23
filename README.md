@@ -4,9 +4,6 @@
 
 **Full-Stack Developer · Java / Spring Boot + React**
 
-백엔드에 강한 풀스택 개발자 주수민입니다.<br />
-Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.
-
 ![Java](https://img.shields.io/badge/Java-1F2937?style=flat)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -20,9 +17,9 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.
 
 ## About Me
 
-기능을 만들 때는 누가 어떤 상황에서 쓸지 먼저 생각합니다. 개발을 마친 뒤에는 응답이 늦게 오거나 같은 요청이 두 번 들어왔을 때 화면에 어떤 결과가 보이는지까지 확인합니다.
+저는 백엔드 개발에 가장 자신이 있습니다. 화면까지 직접 만들어 보니 서버에 어떤 정보를 남겨야 할지도 더 분명해졌습니다.
 
-스윗한 케이크샵에서는 결제 도중 고객이 수량을 바꾼 상품이 장바구니에서 사라지지 않도록 했습니다. 돈워리에서는 같은 결제의 보류 알림이 여러 번 실패해도 취소 알림은 다시 보낼 수 있도록 [알림별로 재시도 횟수를 셌습니다](https://github.com/team-sweethan/DonWorry/pull/457).
+기능을 설계할 때는 사용자가 그 화면을 보고 다음에 어떤 일을 할지 생각합니다. 개발을 마친 뒤에는 응답이 늦거나 같은 요청이 두 번 들어오는 경우도 확인합니다.
 
 ## Tech Stack
 
@@ -30,9 +27,9 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.
 | :--- | :--- |
 | **Backend** | **Java · Spring Boot** · Spring Security · Spring Modulith · JPA · MyBatis |
 | **Frontend** | **React · TypeScript** · Thymeleaf · JavaScript · HTML · CSS |
-| **Database** | MariaDB · Oracle · MySQL · Flyway |
-| **Infra** | AWS EC2 · S3 · Docker · Nginx · GitHub Actions |
-| **Data & AI** | Python · Pandas · YOLO |
+| **Database** | MariaDB · Oracle · Flyway |
+| **Infra** | AWS S3 (프로필 사진) · Docker (MariaDB 테스트) · GitHub Actions (개발 기록 공유) |
+| **Data & AI** | Python · Pandas · YOLO · Selenium |
 
 ## Projects
 
@@ -45,14 +42,16 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.
 
 **소상공인을 위한 모의 카드 결제·정산 서비스** · 신한DS 2차 · 2026.10 ~ 11
 
-- **이상거래 조사** · 조사 API와 [React 화면](https://github.com/team-sweethan/DonWorry/pull/319)을 만들어 보안 담당자의 판정과 실제 결제 처리 결과를 나란히 표시했습니다.
-- **결제 연동** · 결제 담당자가 교육을 먼저 마쳐 [결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받았습니다. 취소 알림을 한 번밖에 보내지 못하던 오류를 고치고 MariaDB에서 확인했습니다.
+처음 맡은 일은 이상거래 조사였습니다. 결제 담당 팀원이 취업으로 교육을 먼저 마치면서 팀원들과 남은 일을 다시 나눴습니다. 저는 조사 기능을 계속 맡으면서 [모의 결제창](https://github.com/team-sweethan/DonWorry/pull/425)과 [웹훅 발송](https://github.com/team-sweethan/DonWorry/pull/451)을 이어받아 케이크샵에 연결했습니다.
+
+- **이상거래 조사** · 조사 API와 [React 화면](https://github.com/team-sweethan/DonWorry/pull/319)을 개발해 보안 담당자가 내린 판정과 실제 결제 처리 결과를 나란히 보여 줬습니다.
+- **결제 알림** · 보류 알림의 실패 횟수가 취소 알림에까지 더해지던 오류를 고쳤습니다. 알림별로 횟수를 따로 세는지 MariaDB에서 확인했습니다.
 - **관리자 홈** · 기존 API를 활용해 [처리할 일과 최근 7일간의 접근 거부 건수](https://github.com/team-sweethan/DonWorry/pull/774)를 한 화면에 배치했습니다.
-- **팀 협업** · 서버 구조를 두고 팀원들과 의견을 조율해 [Spring Modulith를 도입했습니다](https://github.com/team-sweethan/DonWorry/blob/dev/docs/modulith/02-why.md). 코드 리뷰 기준을 정리하고 GitHub Actions로 [이슈와 PR, 설계 문서를 Notion에 모았습니다](https://github.com/team-sweethan/DonWorry/pull/215).
+- **팀 협업** · 팀원들과 의견을 조율해 [Spring Modulith](https://github.com/team-sweethan/DonWorry/blob/dev/docs/modulith/02-why.md)로 업무별 모듈을 나누고 모듈 안에서는 첫 프로젝트의 레이어드 구조를 유지했습니다.
 
 **Tech** · Spring Boot · Spring Modulith · JPA · React · TypeScript
 
-[모듈 구성과 설계 배경](https://github.com/team-sweethan/DonWorry/blob/dev/docs/modulith/03-module-structure.md) · [웹훅 재전송 테스트 #457](https://github.com/team-sweethan/DonWorry/pull/457) · [쇼핑몰 연동 가이드 #800](https://github.com/team-sweethan/DonWorry/pull/800)
+[개발 기록 자동 정리 #215](https://github.com/team-sweethan/DonWorry/pull/215) · [모듈 구성과 설계 배경](https://github.com/team-sweethan/DonWorry/blob/dev/docs/modulith/03-module-structure.md) · [웹훅 재전송 테스트 #457](https://github.com/team-sweethan/DonWorry/pull/457) · [쇼핑몰 연동 가이드 #800](https://github.com/team-sweethan/DonWorry/pull/800)
 
 ### <img src="./assets/cakeshop.svg" width="34" height="24" alt="02"> [스윗한 케이크샵](https://github.com/team-sweethan/cakeshop_refactoring) · 6인 팀장
 
@@ -71,9 +70,8 @@ Java와 Spring Boot로 서버를 개발하고 React로 화면을 만듭니다.
 
 **여행 동행을 구하고 일정을 나누는 커뮤니티** · KOSA 최종 프로젝트 최우수팀 · 2023
 
-- **DB 설계** · 전체 테이블의 관계도를 그리고 Oracle DB를 설계했습니다. Selenium으로 수집한 여행 정보도 테이블에 맞게 가공했습니다.
-- **관리자 기능** · 대시보드와 회원·게시글·신고 관리 화면을 만들었습니다.
-- **신고 처리** · 매일 새벽 4시에 신고가 5건 이상 쌓인 회원의 이용을 자동으로 제한합니다.
+- **DB 설계** · Oracle에서 전체 테이블을 설계하고 테이블 간의 관계를 ERD로 정리했습니다. Selenium으로 수집한 여행 정보도 테이블에 맞게 가공했습니다.
+- **관리자 화면** · [회원](https://github.com/dustn5749/TANTAN/blob/main/src/main/resources/mapper/member.xml)과 [게시글](https://github.com/dustn5749/TANTAN/blob/main/src/main/resources/mapper/us.xml) 목록은 지금 보는 페이지에 필요한 행만 조회했습니다. 대시보드에서는 월별 가입자 수와 게시글 수를 한 그래프에서 비교할 수 있게 했습니다.
 
 **Tech** · Oracle · MyBatis · JavaScript · Chart.js · Selenium
 
