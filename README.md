@@ -1,18 +1,10 @@
 <div align="center">
 
-[![AI Fluency](https://img.shields.io/badge/Claude-AI%20Fluency-D97757?style=flat&logo=anthropic&logoColor=white)](./assets/ai-fluency-badge.png)
-[![GenAI](https://img.shields.io/badge/Google%20Skills-GenAI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
-
 # 주수민 · ssume98
 
 **Full-Stack Developer · Java / Spring Boot + React**
 
-![Java](https://img.shields.io/badge/Java-1F2937?style=flat)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+[포트폴리오 joopyter.shop](https://joopyter.shop) · [연락처](https://joopyter.shop/#contact)
 
 [Projects](#projects) · [Tech Stack](#tech-stack) · [Experience](#experience--education)
 
@@ -20,9 +12,7 @@
 
 ## About Me
 
-백엔드에 강한 풀스택 개발자 주수민입니다. Java와 Spring Boot로 서버를 만들고 React로 화면을 개발합니다.
-
-기능을 설계할 때는 사용자가 화면을 보고 어떤 결정을 내릴지 먼저 생각합니다. 돈워리에서 보안 담당자가 승인 취소를 요청해도 실제로 취소되기까지는 시간이 걸렸습니다. 그래서 조사 화면에 담당자의 판정과 결제 처리 결과를 나란히 표시해 아직 처리 중인 결제를 구분할 수 있게 했습니다.
+Java와 Spring Boot로 서버를 만들고 React로 화면을 개발합니다. 기능을 설계할 때는 사용자가 화면을 보고 어떤 결정을 내릴지 먼저 생각합니다.
 
 ## Projects
 
@@ -90,8 +80,10 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 
 **자격증** · 정보처리기사 · ADsP · SQLD
 
-
 ## 수료
 
 - Google Skills — 생성형 AI 소개 (Introduction to Generative AI) 수료, 2026.12
 - Anthropic — AI Fluency 수료 (퀴즈 100%), 2026.12
+
+[![AI Fluency](https://img.shields.io/badge/Claude-AI%20Fluency-D97757?style=flat&logo=anthropic&logoColor=white)](./assets/ai-fluency-badge.png)
+[![GenAI](https://img.shields.io/badge/Google%20Skills-GenAI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
