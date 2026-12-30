@@ -86,3 +86,11 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 | 2017.02 ~ 2023.02 | **동서대학교** 인공지능응용학과 졸업 · 빅데이터전공(복수전공) |
 
 **자격증** · 정보처리기사 · ADsP · SQLD
+
+
+## 수료
+
+[![Google Skills - Introduction to Generative AI](https://img.shields.io/badge/Google%20Skills-Introduction%20to%20Generative%20AI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
+
+- Google Skills — 생성형 AI 소개 (Introduction to Generative AI) 수료, 2026.12
+- 
