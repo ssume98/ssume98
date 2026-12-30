@@ -93,7 +93,5 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 
 ## 수료
 
-[![Google Skills - Introduction to Generative AI](https://img.shields.io/badge/Google%20Skills-Introduction%20to%20Generative%20AI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
-
 - Google Skills — 생성형 AI 소개 (Introduction to Generative AI) 수료, 2026.12
-- 
+- Anthropic — AI Fluency 수료 (퀴즈 100%), 2026.12
