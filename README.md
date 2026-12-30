@@ -1,6 +1,7 @@
-<div align="center"> [![AI Fluency](https://img.shields.io/badge/Claude-AI%20Fluency-D97757?style=flat&logo=anthropic&logoColor=white)](https://academy.claude.com/ko/courses/ai-fluency-framework-foundations/badge)
-  
-  [![GenAI](https://img.shields.io/badge/Google%20Skills-GenAI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
+<div align="center">
+
+[![AI Fluency](https://img.shields.io/badge/Claude-AI%20Fluency-D97757?style=flat&logo=anthropic&logoColor=white)](https://academy.claude.com/ko/courses/ai-fluency-framework-foundations/badge)
+[![GenAI](https://img.shields.io/badge/Google%20Skills-GenAI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
 
 # 주수민 · ssume98
 
