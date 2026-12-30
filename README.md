@@ -1,6 +1,6 @@
 <div align="center">
   
-  [![Google Skills - Introduction to Generative AI](https://img.shields.io/badge/Google%20Skills-Introduction%20to%20Generative%20AI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
+  [![GenAI](https://img.shields.io/badge/Google%20Skills-GenAI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
 
 # 주수민 · ssume98
 
