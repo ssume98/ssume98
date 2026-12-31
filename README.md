@@ -1,6 +1,6 @@
 <div align="center">
 
-# 주수민 · ssume98
+# 주수민
 
 **Full-Stack Developer · Java / Spring Boot + React**
 
