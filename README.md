@@ -1,10 +1,16 @@
 <div align="center">
 
-# 주수민
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/banner-dark.svg" />
+  <img src="./assets/profile/banner-light.svg" width="100%" alt="Java로 서버를, React로 화면을. Full-Stack Developer" />
+</picture>
+
+<h1>주수민 <a href="./assets/ai-fluency-badge.png"><img src="./assets/profile/badge-claude.svg" width="30" height="30" align="center" alt="Claude AI Fluency 수료" title="Claude AI Fluency 수료" /></a> <a href="https://www.skills.google/course_templates/536"><img src="./assets/profile/badge-google.svg" width="30" height="30" align="center" alt="Google Skills 생성형 AI 소개 수료" title="Google Skills 생성형 AI 소개 수료" /></a></h1>
 
 **Full-Stack Developer · Java / Spring Boot + React**
 
-[포트폴리오 joopyter.shop](https://joopyter.shop) · [연락처](https://joopyter.shop/#contact)
+<a href="https://joopyter.shop"><img src="./assets/profile/link-portfolio.svg" height="38" alt="포트폴리오 보기" /></a>
+<a href="https://joopyter.shop/#contact"><img src="./assets/profile/link-contact.svg" height="38" alt="연락하기" /></a>
 
 [Projects](#projects) · [Tech Stack](#tech-stack) · [Experience](#experience--education)
 
@@ -63,11 +69,11 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 
 | 분야 | 사용 기술 |
 | :--- | :--- |
-| **Backend** | **Java · Spring Boot** · Spring Security · Spring Modulith · JPA · MyBatis |
-| **Frontend** | **React · TypeScript** · Thymeleaf · JavaScript · HTML · CSS |
-| **Database** | MariaDB · Oracle · Flyway |
-| **Infra** | AWS EC2 · S3 · Docker · GitHub Actions |
-| **Data & AI** | Python · Pandas · YOLO · Selenium |
+| **Backend** | <img src="./assets/profile/tech/java.svg" width="36" height="36" alt="" title="Java" /> <img src="./assets/profile/tech/spring.svg" width="36" height="36" alt="" title="Spring" /> <img src="./assets/profile/tech/springsecurity.svg" width="36" height="36" alt="" title="Spring Security" /><br>**Java · Spring Boot** · Spring Security · Spring Modulith · JPA · MyBatis |
+| **Frontend** | <img src="./assets/profile/tech/react.svg" width="36" height="36" alt="" title="React" /> <img src="./assets/profile/tech/typescript.svg" width="36" height="36" alt="" title="TypeScript" /> <img src="./assets/profile/tech/thymeleaf.svg" width="36" height="36" alt="" title="Thymeleaf" /> <img src="./assets/profile/tech/javascript.svg" width="36" height="36" alt="" title="JavaScript" /> <img src="./assets/profile/tech/html5.svg" width="36" height="36" alt="" title="HTML" /> <img src="./assets/profile/tech/css3.svg" width="36" height="36" alt="" title="CSS" /><br>**React · TypeScript** · Thymeleaf · JavaScript · HTML · CSS |
+| **Database** | <img src="./assets/profile/tech/mariadb.svg" width="36" height="36" alt="" title="MariaDB" /> <img src="./assets/profile/tech/oracle.svg" width="36" height="36" alt="" title="Oracle" /> <img src="./assets/profile/tech/flyway.svg" width="36" height="36" alt="" title="Flyway" /><br>MariaDB · Oracle · Flyway |
+| **Infra** | <img src="./assets/profile/tech/amazonwebservices.svg" width="36" height="36" alt="" title="AWS" /> <img src="./assets/profile/tech/docker.svg" width="36" height="36" alt="" title="Docker" /> <img src="./assets/profile/tech/githubactions.svg" width="36" height="36" alt="" title="GitHub Actions" /><br>AWS EC2 · S3 · Docker · GitHub Actions |
+| **Data & AI** | <img src="./assets/profile/tech/python.svg" width="36" height="36" alt="" title="Python" /> <img src="./assets/profile/tech/pandas.svg" width="36" height="36" alt="" title="Pandas" /> <img src="./assets/profile/tech/selenium.svg" width="36" height="36" alt="" title="Selenium" /><br>Python · Pandas · YOLO · Selenium |
 
 ## Experience & Education
 
@@ -82,8 +88,5 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 
 ## 수료
 
-- Google Skills — 생성형 AI 소개 (Introduction to Generative AI) 수료, 2026.12
-- Anthropic — AI Fluency 수료 (퀴즈 100%), 2026.12
-
-[![AI Fluency](https://img.shields.io/badge/Claude-AI%20Fluency-D97757?style=flat&logo=anthropic&logoColor=white)](./assets/ai-fluency-badge.png)
-[![GenAI](https://img.shields.io/badge/Google%20Skills-GenAI-4285F4?style=flat&logo=google&logoColor=white)](https://www.skills.google/course_templates/536)
+- Google Skills — [생성형 AI 소개 (Introduction to Generative AI)](https://www.skills.google/course_templates/536) 수료, 2026.12
+- Anthropic — [AI Fluency](./assets/ai-fluency-badge.png) 수료, 2026.12
