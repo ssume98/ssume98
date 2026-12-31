@@ -5,7 +5,7 @@
   <img src="./assets/profile/banner-light.svg" width="100%" alt="Java로 서버를, React로 화면을. Full-Stack Developer" />
 </picture>
 
-<h1>주수민 <a href="./assets/ai-fluency-badge.png"><img src="./assets/profile/badge-claude.svg" width="30" height="30" align="center" alt="Claude AI Fluency 수료" title="Claude AI Fluency 수료" /></a> <a href="https://www.skills.google/course_templates/536"><img src="./assets/profile/badge-google.svg" width="30" height="30" align="center" alt="Google Skills 생성형 AI 소개 수료" title="Google Skills 생성형 AI 소개 수료" /></a></h1>
+<h1>주수민 <a href="./assets/ai-fluency-badge.png"><img src="./assets/profile/badge-claude.svg" width="28" height="28" alt="Claude AI Fluency 수료" title="Claude AI Fluency 수료" /></a> <a href="https://www.skills.google/course_templates/536"><img src="./assets/profile/badge-google.svg" width="28" height="28" alt="Google Skills 생성형 AI 소개 수료" title="Google Skills 생성형 AI 소개 수료" /></a></h1>
 
 **Full-Stack Developer · Java / Spring Boot + React**
 
