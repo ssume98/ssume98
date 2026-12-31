@@ -5,7 +5,7 @@
   <img src="./assets/profile/banner-light.svg" width="100%" alt="Java로 서버를, React로 화면을. Full-Stack Developer" />
 </picture>
 
-<h1>주수민 <a href="./assets/ai-fluency-badge.png"><img src="./assets/profile/badge-claude.svg" width="28" height="28" alt="Claude AI Fluency 수료" title="Claude AI Fluency 수료" /></a> <a href="https://www.skills.google/course_templates/536"><img src="./assets/profile/badge-google.svg" width="28" height="28" alt="Google Skills 생성형 AI 소개 수료" title="Google Skills 생성형 AI 소개 수료" /></a> <a href="https://academy.openai.com/home/courses/ai-foundations-juzjs"><img src="./assets/profile/badge-openai.svg" width="28" height="28" alt="OpenAI Academy AI Foundations 수료" title="OpenAI Academy AI Foundations 수료" /></a> <a href="https://credentials.databricks.com/84c7a95f-7d44-4091-b856-751771aeb3fa"><img src="./assets/profile/badge-databricks.svg" width="28" height="28" alt="Databricks Generative AI Fundamentals 수료" title="Databricks Generative AI Fundamentals 수료" /></a></h1>
+<h1>주수민 <a href="./assets/ai-fluency-badge.png"><img src="./assets/profile/badge-claude.svg" width="28" height="28" alt="Claude AI Fluency 수료" title="Claude AI Fluency 수료" /></a> <a href="https://www.skills.google/course_templates/536"><img src="./assets/profile/badge-google.svg" width="28" height="28" alt="Google Skills 생성형 AI 소개 수료" title="Google Skills 생성형 AI 소개 수료" /></a> <a href="https://academy.openai.com/public/courses/ai-foundations-juzjs"><img src="./assets/profile/badge-openai.svg" width="28" height="28" alt="OpenAI Academy AI Foundations 수료" title="OpenAI Academy AI Foundations 수료" /></a> <a href="https://credentials.databricks.com/84c7a95f-7d44-4091-b856-751771aeb3fa"><img src="./assets/profile/badge-databricks.svg" width="28" height="28" alt="Databricks Generative AI Fundamentals 수료" title="Databricks Generative AI Fundamentals 수료" /></a></h1>
 
 **Full-Stack Developer · Java / Spring Boot + React**
 
@@ -91,5 +91,5 @@ Oracle로 전체 DB를 설계하고 관리자 화면을 개발했습니다. 여�
 
 - Google Skills — [생성형 AI 소개 (Introduction to Generative AI)](https://www.skills.google/course_templates/536) 수료, 2026.12
 - Anthropic — [AI Fluency](./assets/ai-fluency-badge.png) 수료, 2026.12
-- OpenAI Academy — [AI Foundations](https://academy.openai.com/home/courses/ai-foundations-juzjs) 수료, 2026.12
+- OpenAI Academy — [AI Foundations](https://academy.openai.com/public/courses/ai-foundations-juzjs) 수료, 2026.12
 - Databricks Academy — [Generative AI Fundamentals](https://credentials.databricks.com/84c7a95f-7d44-4091-b856-751771aeb3fa) 수료, 2026.12
